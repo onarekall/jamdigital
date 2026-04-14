@@ -1,0 +1,64 @@
+/* jam-ext.css */
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Latar belakang biru langit pucat yang 'sunyi' */
+  background: #ccd9e8; 
+  font-family: 'Courier New', monospace;
+  overflow: hidden;
+  /* Efek grain halus agar seperti foto lama */
+  background-image: url("https://transparenttextures.com");
+}
+
+.kotak-jam {
+  text-align: center;
+  padding: 80px;
+  border-radius: 50%;
+  /* Glow putih raksasa di belakang teks */
+  box-shadow: 0 0 200px 100px rgba(255, 255, 255, 0.9);
+  /* Animasi melayang yang lambat */
+  animation: melayang 8s infinite ease-in-out;
+}
+
+#jam {
+  /* Font Raksasa dan Terang Menyala */
+  font-size: 180px; 
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 0.8;
+  letter-spacing: -8px;
+  /* Layering glow: putih ke kuning neon */
+  text-shadow: 
+    0 0 10px #fff, 
+    0 0 30px #fff, 
+    0 0 60px #eeff04, 
+    0 0 100px #eeff04;
+}
+
+#tanggal {
+  font-size: 35px;
+  color: #eeff04;
+  margin-bottom: 20px;
+  text-transform: lowercase;
+  font-style: italic;
+  opacity: 0.8;
+  /* Efek blur tipis pada teks tanggal */
+  filter: blur(0.5px);
+  text-shadow: 0 0 15px rgba(255, 255, 255, 1);
+}
+
+/* Animasi Dreamcore: Melayang + Sedikit Blur Bergantian */
+@keyframes melayang {
+  0%, 100% { 
+    transform: translateY(0) scale(1); 
+    filter: blur(0px); 
+  }
+  50% { 
+    transform: translateY(-30px) scale(1.02); 
+    filter: blur(3px); /* Kadang jadi buram seperti mimpi */
+  }
+}
